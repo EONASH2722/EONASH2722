@@ -3,6 +3,8 @@
 - 🌱 I’m currently learning C#
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me by janmeshmeena10@gmail.com
+- X Id- @janmeshmeena10
+- Insta Id- girik._.z
 - 😄 Pronouns: HE/HIM
 - ⚡ Fun fact: ...
 
